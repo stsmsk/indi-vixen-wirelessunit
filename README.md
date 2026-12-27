@@ -5,6 +5,61 @@ The current release is **0.1.139** and has been developed for an SXP2 mount,
 Wireless Unit firmware 2.60, Raspberry Pi OS Trixie, and INDI 2.2.3.1
 (public INDI API version 2.2.3).
 
+## Public Field Test Release
+
+[![Release](https://img.shields.io/badge/release-v0.1.139-blue)](https://github.com/stsmsk/indi-vixen-wirelessunit/releases/tag/v0.1.139)
+[![Status](https://img.shields.io/badge/status-field%20testing-orange)](https://github.com/stsmsk/indi-vixen-wirelessunit/releases)
+[![License](https://img.shields.io/badge/license-GPL--3.0--or--later-green)](COPYING)
+
+A pre-built Debian package is now available for public field testing.
+
+### Download
+
+- [Download Debian Package (ARM64)](https://github.com/stsmsk/indi-vixen-wirelessunit/releases/download/v0.1.139/indi-vixen-wirelessunit_0.1.139-1_arm64.deb)
+- [Release Notes](https://github.com/stsmsk/indi-vixen-wirelessunit/releases/tag/v0.1.139)
+
+### Installation
+
+```bash
+sudo apt install ./indi-vixen-wirelessunit_0.1.139-1_arm64.deb
+```
+
+### Field Testers Wanted!
+
+This driver has been developed and tested primarily using a Vixen SXP2 mount.
+
+I am looking for volunteers to help verify compatibility with other Vixen Wireless Unit-compatible mounts, firmware versions, and operating environments.
+
+Both successful test results and bug reports are greatly appreciated.
+
+Please share your feedback through [GitHub Issues](https://github.com/stsmsk/indi-vixen-wirelessunit/issues).
+
+My goal is to make this driver reliable and widely available to the Vixen and INDI communities, and eventually to contribute it to the official INDI project.
+
+Thank you for your support and cooperation!
+
+---
+
+### フィールドテスター募集
+
+フィールドテスト用のDebianバイナリパッケージを公開しました。
+
+- [Debianパッケージのダウンロード（ARM64）](https://github.com/stsmsk/indi-vixen-wirelessunit/releases/download/v0.1.139/indi-vixen-wirelessunit_0.1.139-1_arm64.deb)
+- [リリースノート](https://github.com/stsmsk/indi-vixen-wirelessunit/releases/tag/v0.1.139)
+
+本ドライバーは、Vixen SXP2赤道儀を中心に開発・動作確認を行っています。
+
+さまざまな赤道儀や動作環境での互換性確認、信頼性向上のため、フィールドテストにご協力いただける方を募集しています。
+
+不具合の報告だけでなく、正常に動作したという情報も大歓迎です。
+
+動作確認結果、ご意見、ご要望などは、[GitHub Issues](https://github.com/stsmsk/indi-vixen-wirelessunit/issues)にお寄せください。
+
+将来的には、INDI公式プロジェクトへのドライバー提供を目指しています。
+
+皆様のご支援とご協力をよろしくお願いいたします。
+
+---
 ## Features
 
 - UDP discovery and connection to the Wireless Unit, retrying every five seconds until cancelled
